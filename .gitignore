@@ -1,0 +1,14 @@
+.env
+config.env
+*.log
+*.tmp
+*.bak
+__pycache__/
+.venv/
+node_modules/
+.DS_Store
+# 認証情報は絶対にコミットしない
+credentials/
+secrets/
+*.token
+*.pem

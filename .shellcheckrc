@@ -1,0 +1,4 @@
+# 90-verify.sh の check 関数は eval 経由で展開するため、単一引用符は意図通り
+disable=SC2016
+# 動的 source は環境依存で警告無効
+disable=SC1091
